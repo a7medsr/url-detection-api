@@ -1,0 +1,21 @@
+# Model files — baked into Docker image, not needed in GitHub
+Models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Data files
+*.csv
+merged_data/
+clean data/
+orignal datasets/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
